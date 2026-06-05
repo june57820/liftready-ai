@@ -1,0 +1,125 @@
+{
+  "id": "demo-003",
+  "anonymizedName": "부산 원도심 노유자시설 사례",
+  "region": "부산광역시",
+  "facilityType": "노유자시설",
+  "elevatorCount": 1,
+  "daysUntilExpiry": 12,
+  "workflowStage": "D-14",
+  "inspectionReadyScore": 79.9,
+  "serviceContinuityScore": 86.8,
+  "portfolioPriorityScore": 78.6,
+  "dataConfidenceGrade": "Medium",
+  "publicLabel": "방문 전 확인 권장",
+  "top5": ["문·출입구", "비상통화·구출", "조명·표시·안내", "제어·전기·안전장치", "승강로·피트·기계실"],
+  "addressMasked": "부산광역시 원도심 ○○길 일대",
+  "elevatorSpecs": {
+    "maxCapacityPersons": 13,
+    "ratedLoadKg": 900,
+    "serviceFloors": "1F~7F",
+    "elevatorType": "승객용",
+    "installationYear": 2011
+  },
+  "dataConfidence": {
+    "grade": "Medium",
+    "idMatched": true,
+    "freshness": "파일데이터 기반 / 검사유효기간 API 최신조회 권장",
+    "completeness": 0.84,
+    "notes": ["승강기고유번호 매칭 완료", "검사유효기간 임박", "승강기 1대 시설로 대체 이동수단 확인 필요", "공개용 안내는 내부 세부항목 비노출"]
+  },
+  "scoreFactors": {
+    "aging": 81,
+    "inspectionUrgency": 96,
+    "recentInspectionResult": 74,
+    "failurePattern": 78,
+    "facilityImportance": 92,
+    "inspectionExecutionRisk": 86
+  },
+  "recommendations": [
+    {
+      "rank": 1,
+      "category": "문·출입구",
+      "sourceType": "SimilarGroupTop3",
+      "reason": "승강기 1대 시설에서는 문·출입구 상태가 이용 가능성에 직접 영향을 줄 수 있어 사전 확인이 필요합니다.",
+      "similarGroupEvidence": "노유자시설 / 승객용 / 10년 이상 그룹에서 출입구 계열 항목이 반복적으로 확인되었습니다.",
+      "inspectionStandardEvidence": "문 작동상태, 출입구 안전장치, 이물 간섭 여부를 검사 전 확인해야 합니다.",
+      "pastFailureEvidence": "유사 사례에서 문 닫힘 지연, 감지장치 이상, 문턱 주변 이물 문제가 확인되었습니다.",
+      "checklistQuestion": "승강장 문과 카 문이 정상적으로 작동하고 이용자 보조기기 이동 시 간섭이 없습니까?",
+      "workRequestText": "승강기 1대 시설 특성을 고려해 문·출입구 작동상태와 감지장치를 우선 확인해 주시기 바랍니다."
+    },
+    {
+      "rank": 2,
+      "category": "비상통화·구출",
+      "sourceType": "SimilarGroupTop3",
+      "reason": "노유자시설은 비상상황 안내와 외부 연결 확인이 특히 중요하며 방문 전 확인 권장 안내와도 연결됩니다.",
+      "similarGroupEvidence": "노유자시설 유사그룹에서 비상통화 연결과 안내 기능 항목이 상위 반복항목으로 확인되었습니다.",
+      "inspectionStandardEvidence": "비상통화장치, 안내음, 외부 연결상태의 정상 작동 여부를 사전에 확인해야 합니다.",
+      "pastFailureEvidence": "유사 사례에서 비상통화 연결 불안정, 안내음 미작동, 비상연락체계 확인 누락이 나타났습니다.",
+      "checklistQuestion": "비상통화장치가 정상 연결되고 시설 담당자의 응답 절차가 확인되어 있습니까?",
+      "workRequestText": "비상통화 연결상태와 비상 안내 기능을 검사 전 확인하고 담당자 응답 절차를 점검해 주시기 바랍니다."
+    },
+    {
+      "rank": 3,
+      "category": "조명·표시·안내",
+      "sourceType": "SimilarGroupTop3",
+      "reason": "고령 이용자가 많은 시설에서는 층 표시, 방향 표시, 내부 조명의 명확성이 이용 안내 품질과 연결됩니다.",
+      "similarGroupEvidence": "노유자시설 및 승객용 승강기 그룹에서 표시·안내 계열 항목이 반복되었습니다.",
+      "inspectionStandardEvidence": "층 표시, 운행방향 표시, 내부 조명, 안내문 상태를 검사 전 확인해야 합니다.",
+      "pastFailureEvidence": "유사 사례에서 층 표시 불량, 내부 조명 저하, 안내문 훼손이 확인되었습니다.",
+      "checklistQuestion": "층 표시와 내부 조명이 고령 이용자도 쉽게 확인할 수 있는 상태입니까?",
+      "workRequestText": "조명·표시·안내 장치를 확인하고 방문 전 안내에 필요한 기본정보를 정리해 주시기 바랍니다."
+    },
+    {
+      "rank": 4,
+      "category": "제어·전기·안전장치",
+      "sourceType": "ElevatorKindTop2",
+      "reason": "검사유효기간이 임박한 승강기 1대 시설에서는 안전회로와 제어장치 이상 표시의 사전 확인이 필요합니다.",
+      "similarGroupEvidence": "승객용 승강기 유형에서 제어·전기 계열 항목이 보완항목으로 확인되었습니다.",
+      "inspectionStandardEvidence": "제어반 이상 표시, 안전회로 동작상태, 전기장치 접속상태를 확인해야 합니다.",
+      "pastFailureEvidence": "유사 사례에서 안전회로 차단 이력, 제어반 이상 표시, 접점 관리 미흡이 나타났습니다.",
+      "checklistQuestion": "제어반 이상 표시와 안전회로 차단 이력이 점검기록상 확인되어 있습니까?",
+      "workRequestText": "제어·전기·안전장치의 이상 표시와 접속상태를 검사 전 확인해 주시기 바랍니다."
+    },
+    {
+      "rank": 5,
+      "category": "승강로·피트·기계실",
+      "sourceType": "ElevatorKindTop2",
+      "reason": "승강로와 피트 주변의 기본 관리상태는 검사 전 현장 확인의 안정적인 보완항목입니다.",
+      "similarGroupEvidence": "승객용 승강기에서 승강로·피트·기계실 계열 항목이 반복 보완항목으로 확인되었습니다.",
+      "inspectionStandardEvidence": "승강로와 피트 내부의 이물, 누수, 조명, 접근 제한 상태를 확인해야 합니다.",
+      "pastFailureEvidence": "유사 사례에서 피트 이물, 누수 흔적, 기계실 정리상태 미흡이 확인되었습니다.",
+      "checklistQuestion": "피트와 기계실 주변에 이물, 누수, 접근 장애 요소가 없습니까?",
+      "workRequestText": "피트와 기계실 주변 정리상태와 접근 가능 여부를 검사 전 확인해 주시기 바랍니다."
+    }
+  ],
+  "workRequestTemplates": [
+    {
+      "stage": "D-45",
+      "title": "승강기 1대 시설 사전검토",
+      "assignee": "관리주체",
+      "message": "대체 승강기 부족을 고려하여 방문 전 확인 권장 안내와 주요 확인항목을 검토합니다.",
+      "status": "완료"
+    },
+    {
+      "stage": "D-30",
+      "title": "주요 항목 작업요청",
+      "assignee": "유지관리업체",
+      "message": "문·출입구, 비상통화·구출, 조명·표시·안내 항목을 우선 확인해 주시기 바랍니다.",
+      "status": "완료"
+    },
+    {
+      "stage": "D-14",
+      "title": "방문 전 안내 재확인",
+      "assignee": "관리주체",
+      "message": "승강기 1대 시설 특성을 고려해 방문 전 확인 권장 문구와 조치상태를 재확인합니다.",
+      "status": "진행중"
+    },
+    {
+      "stage": "D-7",
+      "title": "최종 확인 및 공유",
+      "assignee": "관리주체 / 유지관리업체",
+      "message": "검사 전 확인항목 조치상태와 이용 안내 문구를 최종 점검합니다.",
+      "status": "대기"
+    }
+  ]
+}

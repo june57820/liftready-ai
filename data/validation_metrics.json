@@ -1,0 +1,160 @@
+{
+  "hitAtK": [
+    {
+      "method": "Global TOP K",
+      "k": 3,
+      "eventHitRate": 0.8383,
+      "categoryRecall": 0.6938,
+      "weightedRecall": 0.6053
+    },
+    {
+      "method": "ElevatorKind TOP K",
+      "k": 3,
+      "eventHitRate": 0.8824,
+      "categoryRecall": 0.6895,
+      "weightedRecall": 0.6301
+    },
+    {
+      "method": "SimilarGroup TOP K",
+      "k": 3,
+      "eventHitRate": 0.8838,
+      "categoryRecall": 0.682,
+      "weightedRecall": 0.6272
+    },
+    {
+      "method": "Hybrid Similar3+Global",
+      "k": 3,
+      "eventHitRate": 0.8878,
+      "categoryRecall": 0.6853,
+      "weightedRecall": 0.6301
+    },
+    {
+      "method": "Hybrid Similar3+Kind2+Global",
+      "k": 3,
+      "eventHitRate": 0.888,
+      "categoryRecall": 0.6853,
+      "weightedRecall": 0.6303
+    },
+    {
+      "method": "Global TOP K",
+      "k": 5,
+      "eventHitRate": 0.9556,
+      "categoryRecall": 0.9176,
+      "weightedRecall": 0.8512
+    },
+    {
+      "method": "ElevatorKind TOP K",
+      "k": 5,
+      "eventHitRate": 0.9599,
+      "categoryRecall": 0.9202,
+      "weightedRecall": 0.8567
+    },
+    {
+      "method": "SimilarGroup TOP K",
+      "k": 5,
+      "eventHitRate": 0.9525,
+      "categoryRecall": 0.9035,
+      "weightedRecall": 0.8463
+    },
+    {
+      "method": "Hybrid Similar3+Global",
+      "k": 5,
+      "eventHitRate": 0.9581,
+      "categoryRecall": 0.917,
+      "weightedRecall": 0.8534
+    },
+    {
+      "method": "Hybrid Similar3+Kind2+Global",
+      "k": 5,
+      "eventHitRate": 0.9599,
+      "categoryRecall": 0.9168,
+      "weightedRecall": 0.854
+    }
+  ],
+  "liftAtQ": [
+    {
+      "problemType": "Broad Problem",
+      "topGroup": "Top 1%",
+      "inspectionEvents": 7206,
+      "problemEvents": 6849,
+      "topProblemRate": 0.9505,
+      "overallAverage": 0.6258,
+      "lift": 1.519
+    },
+    {
+      "problemType": "Broad Problem",
+      "topGroup": "Top 5%",
+      "inspectionEvents": 31527,
+      "problemEvents": 23294,
+      "topProblemRate": 0.7389,
+      "overallAverage": 0.6258,
+      "lift": 1.181
+    },
+    {
+      "problemType": "Broad Problem",
+      "topGroup": "Top 10%",
+      "inspectionEvents": 63474,
+      "problemEvents": 47613,
+      "topProblemRate": 0.7501,
+      "overallAverage": 0.6258,
+      "lift": 1.199
+    },
+    {
+      "problemType": "Broad Problem",
+      "topGroup": "Top 20%",
+      "inspectionEvents": 126319,
+      "problemEvents": 99963,
+      "topProblemRate": 0.7914,
+      "overallAverage": 0.6258,
+      "lift": 1.265
+    },
+    {
+      "problemType": "Strict Problem",
+      "topGroup": "Top 1%",
+      "inspectionEvents": 7206,
+      "problemEvents": 280,
+      "topProblemRate": 0.0389,
+      "overallAverage": 0.0208,
+      "lift": 1.869
+    },
+    {
+      "problemType": "Strict Problem",
+      "topGroup": "Top 5%",
+      "inspectionEvents": 31527,
+      "problemEvents": 971,
+      "topProblemRate": 0.0308,
+      "overallAverage": 0.0208,
+      "lift": 1.482
+    },
+    {
+      "problemType": "Strict Problem",
+      "topGroup": "Top 10%",
+      "inspectionEvents": 63474,
+      "problemEvents": 3487,
+      "topProblemRate": 0.0549,
+      "overallAverage": 0.0208,
+      "lift": 2.643
+    },
+    {
+      "problemType": "Strict Problem",
+      "topGroup": "Top 20%",
+      "inspectionEvents": 126319,
+      "problemEvents": 5748,
+      "topProblemRate": 0.0455,
+      "overallAverage": 0.0208,
+      "lift": 2.189
+    }
+  ],
+  "decile": [
+    { "decile": 1, "broadProblemRate": 0.55, "strictProblemRate": 0.012 },
+    { "decile": 2, "broadProblemRate": 0.58, "strictProblemRate": 0.016 },
+    { "decile": 3, "broadProblemRate": 0.71, "strictProblemRate": 0.018 },
+    { "decile": 4, "broadProblemRate": 0.62, "strictProblemRate": 0.014 },
+    { "decile": 5, "broadProblemRate": 0.55, "strictProblemRate": 0.02 },
+    { "decile": 6, "broadProblemRate": 0.69, "strictProblemRate": 0.022 },
+    { "decile": 7, "broadProblemRate": 0.66, "strictProblemRate": 0.019 },
+    { "decile": 8, "broadProblemRate": 0.69, "strictProblemRate": 0.024 },
+    { "decile": 9, "broadProblemRate": 0.72, "strictProblemRate": 0.038 },
+    { "decile": 10, "broadProblemRate": 0.7501, "strictProblemRate": 0.0549 }
+  ]
+}

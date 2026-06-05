@@ -1,0 +1,125 @@
+{
+  "id": "demo-002",
+  "anonymizedName": "서울 동북권 의료시설 사례",
+  "region": "서울특별시",
+  "facilityType": "의료시설",
+  "elevatorCount": 4,
+  "daysUntilExpiry": 28,
+  "workflowStage": "D-30",
+  "inspectionReadyScore": 88.7,
+  "serviceContinuityScore": 91.2,
+  "portfolioPriorityScore": 89.4,
+  "dataConfidenceGrade": "High",
+  "publicLabel": "방문 전 확인 권장",
+  "top5": ["비상통화·구출", "문·출입구", "제어·전기·안전장치", "조명·표시·안내", "승강로·피트·기계실"],
+  "addressMasked": "서울특별시 동북권 ○○대로 일대",
+  "elevatorSpecs": {
+    "maxCapacityPersons": 20,
+    "ratedLoadKg": 1350,
+    "serviceFloors": "B3~12F",
+    "elevatorType": "병원용 / 승객용",
+    "installationYear": 2017
+  },
+  "dataConfidence": {
+    "grade": "High",
+    "idMatched": true,
+    "freshness": "파일데이터 기반 / API 최신조회 보강 가능",
+    "completeness": 0.95,
+    "notes": ["승강기고유번호 매칭 완료", "검사유효기간 존재", "의료시설 가중 변수 확인", "공개용 안내는 운행연속성 점수 비노출"]
+  },
+  "scoreFactors": {
+    "aging": 64,
+    "inspectionUrgency": 90,
+    "recentInspectionResult": 82,
+    "failurePattern": 87,
+    "facilityImportance": 96,
+    "inspectionExecutionRisk": 88
+  },
+  "recommendations": [
+    {
+      "rank": 1,
+      "category": "비상통화·구출",
+      "sourceType": "SimilarGroupTop3",
+      "reason": "의료시설은 이동 보조가 필요한 방문자가 많아 비상통화 연결성과 구출 안내 기능의 사전 확인이 중요합니다.",
+      "similarGroupEvidence": "의료시설 / 병원용·승객용 조합에서 비상통화와 비상 안내 항목이 상위 반복항목으로 확인되었습니다.",
+      "inspectionStandardEvidence": "비상통화장치의 연결상태, 안내음, 외부 응답 체계는 검사 전 정상 작동 여부를 확인해야 합니다.",
+      "pastFailureEvidence": "유사 사례에서 통화 연결 지연, 안내음 미출력, 비상 연락처 정보 누락이 반복되었습니다.",
+      "checklistQuestion": "비상통화장치가 실제 연결되고 응답 절차가 시설 운영시간 기준으로 확인되어 있습니까?",
+      "workRequestText": "의료시설 운행연속성 확보를 위해 비상통화 연결상태와 비상 안내 기능을 우선 확인해 주시기 바랍니다."
+    },
+    {
+      "rank": 2,
+      "category": "문·출입구",
+      "sourceType": "SimilarGroupTop3",
+      "reason": "이동 보조기기와 침상 이동이 발생할 수 있어 문 열림·닫힘, 출입구 감지장치 확인이 필요합니다.",
+      "similarGroupEvidence": "의료시설 유사그룹에서 출입구 감지, 문턱 간섭, 문 닫힘 항목이 반복적으로 나타났습니다.",
+      "inspectionStandardEvidence": "승강장 문과 카 문의 작동상태, 출입구 안전장치, 이물 간섭 여부를 사전에 확인해야 합니다.",
+      "pastFailureEvidence": "과거 유사 사례에서 감지장치 민감도 저하, 문 닫힘 지연, 문턱 주변 이물 사례가 확인되었습니다.",
+      "checklistQuestion": "환자 이동 동선에서 승강장 문과 카 문이 충분히 안정적으로 작동합니까?",
+      "workRequestText": "문·출입구 작동상태와 감지장치 상태를 의료시설 이용 동선 기준으로 점검해 주시기 바랍니다."
+    },
+    {
+      "rank": 3,
+      "category": "제어·전기·안전장치",
+      "sourceType": "SimilarGroupTop3",
+      "reason": "운행연속성이 중요한 시설 특성상 제어반 이상 표시와 안전회로 상태를 사전에 확인할 필요가 있습니다.",
+      "similarGroupEvidence": "의료시설 승강기 그룹에서 제어·전기 계열 항목이 반복 보완항목으로 확인되었습니다.",
+      "inspectionStandardEvidence": "제어장치, 안전회로, 전기 접속부의 이상 표시와 정상 동작 여부를 검사 전 확인해야 합니다.",
+      "pastFailureEvidence": "유사 사례에서 제어반 경고 표시, 안전회로 차단 이력, 접점 관리 미흡이 발견되었습니다.",
+      "checklistQuestion": "제어반 이상 표시와 안전회로 차단 이력이 최근 점검기록에서 확인되었습니까?",
+      "workRequestText": "제어·전기·안전장치의 이상 표시와 안전회로 동작상태를 검사 전 재확인해 주시기 바랍니다."
+    },
+    {
+      "rank": 4,
+      "category": "조명·표시·안내",
+      "sourceType": "ElevatorKindTop2",
+      "reason": "의료시설 방문자는 층 안내와 운행방향 표시를 빠르게 확인해야 하므로 표시·안내 품질 점검이 필요합니다.",
+      "similarGroupEvidence": "병원용 및 승객용 승강기에서 층 표시와 내부 조명 항목이 안정적으로 확인되었습니다.",
+      "inspectionStandardEvidence": "층 표시, 운행방향 표시, 내부 조명, 안내표지의 정상 작동 여부를 확인해야 합니다.",
+      "pastFailureEvidence": "유사 사례에서 층 표시 지연, 내부 조명 불량, 안내표지 훼손 사례가 확인되었습니다.",
+      "checklistQuestion": "층 표시와 운행방향 표시가 모든 주요 층에서 명확하게 확인됩니까?",
+      "workRequestText": "조명·표시·안내 장치가 의료시설 이용자 동선에서 명확히 보이는지 확인해 주시기 바랍니다."
+    },
+    {
+      "rank": 5,
+      "category": "승강로·피트·기계실",
+      "sourceType": "ElevatorKindTop2",
+      "reason": "운행 공백을 줄이기 위해 피트와 기계실 주변의 기본 관리상태를 검사 전에 정리해야 합니다.",
+      "similarGroupEvidence": "병원용·승객용 승강기에서 승강로·피트·기계실 항목이 보완항목으로 확인되었습니다.",
+      "inspectionStandardEvidence": "승강로, 피트, 기계실의 이물, 누수, 접근 제한 상태를 검사 전 확인해야 합니다.",
+      "pastFailureEvidence": "유사 사례에서 피트 내 이물, 기계실 정리상태 미흡, 접근 장애 요소가 확인되었습니다.",
+      "checklistQuestion": "피트와 기계실 주변에 이물, 누수, 접근 장애 요소가 정리되어 있습니까?",
+      "workRequestText": "피트와 기계실 주변 정리상태를 검사 전 확인하고 접근 장애 요소를 제거해 주시기 바랍니다."
+    }
+  ],
+  "workRequestTemplates": [
+    {
+      "stage": "D-45",
+      "title": "의료시설 운행연속성 확인",
+      "assignee": "관리주체",
+      "message": "의료시설 이용 동선과 비상통화 기능을 중심으로 검사 전 확인항목을 검토합니다.",
+      "status": "완료"
+    },
+    {
+      "stage": "D-30",
+      "title": "우선 작업요청 발송",
+      "assignee": "유지관리업체",
+      "message": "비상통화·구출, 문·출입구, 제어·전기·안전장치를 우선 점검해 주시기 바랍니다.",
+      "status": "진행중"
+    },
+    {
+      "stage": "D-14",
+      "title": "운영동선 재확인",
+      "assignee": "관리주체 / 유지관리업체",
+      "message": "의료시설 주요 동선의 승강기 이용 안내와 조치상태를 재확인합니다.",
+      "status": "대기"
+    },
+    {
+      "stage": "D-7",
+      "title": "검사 전 최종 공유",
+      "assignee": "관리주체 / 유지관리업체",
+      "message": "검사 전 확인항목과 운영 중 안내 필요사항을 최종 공유합니다.",
+      "status": "대기"
+    }
+  ]
+}

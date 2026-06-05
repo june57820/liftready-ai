@@ -1,0 +1,11 @@
+{
+  "activeElevators": 865161,
+  "reportBuildings": 365182,
+  "failureRows": 1270935,
+  "idMatchRate": 98.26,
+  "hybridTop5HitRate": 0.9599,
+  "strictProblemLift10": 2.643,
+  "installationMasterRows": 885648,
+  "evidenceReports": 365182,
+  "publicGuides": 365182
+}

@@ -1,0 +1,125 @@
+{
+  "id": "demo-001",
+  "anonymizedName": "경기 평택시 숙박시설 사례",
+  "region": "경기도 평택시",
+  "facilityType": "숙박시설",
+  "elevatorCount": 2,
+  "daysUntilExpiry": 42,
+  "workflowStage": "D-45",
+  "inspectionReadyScore": 84.2,
+  "serviceContinuityScore": 76.5,
+  "portfolioPriorityScore": 81.1,
+  "dataConfidenceGrade": "High",
+  "publicLabel": "방문 전 확인 권장",
+  "top5": ["문·출입구", "제어·전기·안전장치", "비상통화·구출", "승강로·피트·기계실", "조명·표시·안내"],
+  "addressMasked": "경기도 평택시 ○○로 일대",
+  "elevatorSpecs": {
+    "maxCapacityPersons": 15,
+    "ratedLoadKg": 1000,
+    "serviceFloors": "B1~10F",
+    "elevatorType": "승객용",
+    "installationYear": 2014
+  },
+  "dataConfidence": {
+    "grade": "High",
+    "idMatched": true,
+    "freshness": "파일데이터 기반 / API 최신조회 보강 가능",
+    "completeness": 0.92,
+    "notes": ["승강기고유번호 매칭 완료", "검사유효기간 존재", "핵심 제원 컬럼 확인", "공개용 안내는 내부 점수 비노출"]
+  },
+  "scoreFactors": {
+    "aging": 72,
+    "inspectionUrgency": 84,
+    "recentInspectionResult": 77,
+    "failurePattern": 89,
+    "facilityImportance": 80,
+    "inspectionExecutionRisk": 75
+  },
+  "recommendations": [
+    {
+      "rank": 1,
+      "category": "문·출입구",
+      "sourceType": "SimilarGroupTop3",
+      "reason": "동일 용도·유사 연식대 승강기에서 문 닫힘, 문턱, 출입구 안전장치 관련 확인항목이 반복적으로 나타났습니다.",
+      "similarGroupEvidence": "숙박시설 / 승객용 / 10년 이상 그룹에서 출입구 계열 항목이 상위 반복항목으로 확인되었습니다.",
+      "inspectionStandardEvidence": "출입구 주변의 문 작동상태, 안전장치, 이물 간섭 여부를 검사 전 확인해야 합니다.",
+      "pastFailureEvidence": "과거 유사 사례에서 문 닫힘 불량, 출입구 감지장치 이상, 문턱 주변 이물 문제가 반복되었습니다.",
+      "checklistQuestion": "승강장 문과 카 문이 정상적으로 열리고 닫히며, 이물 간섭이나 감지장치 이상이 없습니까?",
+      "workRequestText": "검사 전 문·출입구 작동상태와 안전장치 감지 여부를 우선 점검해 주시기 바랍니다."
+    },
+    {
+      "rank": 2,
+      "category": "제어·전기·안전장치",
+      "sourceType": "SimilarGroupTop3",
+      "reason": "유사 시설군에서 제어반, 안전회로, 전기장치 관련 보완 요청이 반복되는 경향이 있습니다.",
+      "similarGroupEvidence": "동일 시설유형과 승강기종류 조합에서 제어·전기 계열 항목이 TOP3 안에 포함되었습니다.",
+      "inspectionStandardEvidence": "제어장치와 안전회로는 정상 동작 여부와 이상 신호 발생 여부를 사전에 확인해야 합니다.",
+      "pastFailureEvidence": "과거 불합격 상세에서 제어신호 이상, 안전장치 동작 불량, 전기 계통 접점 문제가 확인되었습니다.",
+      "checklistQuestion": "제어반 이상 표시, 안전회로 차단 이력, 전기장치 접속 상태를 확인했습니까?",
+      "workRequestText": "제어·전기·안전장치 관련 이상 표시와 안전회로 동작상태를 사전 확인해 주시기 바랍니다."
+    },
+    {
+      "rank": 3,
+      "category": "비상통화·구출",
+      "sourceType": "SimilarGroupTop3",
+      "reason": "교통약자 방문 가능성이 있는 시설에서는 비상통화와 구출 관련 기능 확인이 중요합니다.",
+      "similarGroupEvidence": "숙박시설 및 다중이용시설 그룹에서 비상통화장치 확인항목이 반복적으로 나타났습니다.",
+      "inspectionStandardEvidence": "비상통화장치, 외부 연결상태, 비상 시 안내 기능의 정상 작동 여부를 확인해야 합니다.",
+      "pastFailureEvidence": "유사 사례에서 비상통화 연결 불량, 안내음 미작동, 비상연락체계 미흡 사례가 발견되었습니다.",
+      "checklistQuestion": "비상통화장치가 실제 연결되고, 비상 상황 안내가 정상적으로 제공됩니까?",
+      "workRequestText": "비상통화 연결상태와 비상구출 관련 안내 기능을 검사 전 확인해 주시기 바랍니다."
+    },
+    {
+      "rank": 4,
+      "category": "승강로·피트·기계실",
+      "sourceType": "ElevatorKindTop2",
+      "reason": "승객용 승강기에서 승강로, 피트, 기계실 주변 관리상태는 반복적으로 확인되는 보완항목입니다.",
+      "similarGroupEvidence": "승객용 승강기 유형에서 승강로·피트·기계실 계열 항목이 보완항목으로 안정적으로 나타났습니다.",
+      "inspectionStandardEvidence": "승강로와 피트 내부의 누수, 이물, 조명, 접근 제한 상태를 검사 전 확인해야 합니다.",
+      "pastFailureEvidence": "과거 유사 사례에서 피트 내 이물, 누수 흔적, 기계실 정리상태 미흡이 확인되었습니다.",
+      "checklistQuestion": "피트, 승강로, 기계실 주변에 이물, 누수, 접근 장애 요소가 없습니까?",
+      "workRequestText": "피트와 기계실 주변 정리상태, 누수 및 이물 여부를 사전에 점검해 주시기 바랍니다."
+    },
+    {
+      "rank": 5,
+      "category": "조명·표시·안내",
+      "sourceType": "ElevatorKindTop2",
+      "reason": "이용자 안내와 관련된 표시장치, 조명, 층 표시 기능은 공개안내 품질과도 연결됩니다.",
+      "similarGroupEvidence": "승객용 및 숙박시설군에서 표시·안내 계열 항목이 반복적으로 등장했습니다.",
+      "inspectionStandardEvidence": "층 표시, 운행방향 표시, 내부 조명, 안내표지의 정상 작동 여부를 확인해야 합니다.",
+      "pastFailureEvidence": "유사 사례에서 층 표시 불량, 내부 조명 불량, 안내표지 훼손 사례가 확인되었습니다.",
+      "checklistQuestion": "층 표시, 방향 표시, 내부 조명, 안내문이 정상적으로 확인됩니까?",
+      "workRequestText": "조명·표시·안내 장치의 정상 작동 여부와 안내문 훼손 여부를 확인해 주시기 바랍니다."
+    }
+  ],
+  "workRequestTemplates": [
+    {
+      "stage": "D-45",
+      "title": "검사준비 리포트 확인",
+      "assignee": "관리주체",
+      "message": "검사유효기간 도래 전 Hybrid TOP5 확인항목과 근거를 검토합니다.",
+      "status": "완료"
+    },
+    {
+      "stage": "D-30",
+      "title": "유지관리업체 작업요청",
+      "assignee": "유지관리업체",
+      "message": "문·출입구, 제어·전기·안전장치, 비상통화·구출 항목을 우선 점검해 주시기 바랍니다.",
+      "status": "진행중"
+    },
+    {
+      "stage": "D-14",
+      "title": "미조치 항목 확인",
+      "assignee": "관리주체",
+      "message": "작업요청 이후 미조치 항목과 재확인 필요 항목을 점검합니다.",
+      "status": "대기"
+    },
+    {
+      "stage": "D-7",
+      "title": "최종 확인",
+      "assignee": "관리주체 / 유지관리업체",
+      "message": "검사 전 주요 확인항목의 조치상태를 최종 확인합니다.",
+      "status": "대기"
+    }
+  ]
+}
